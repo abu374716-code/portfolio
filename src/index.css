@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --navy-950: #060d18;
+    --navy-900: #08101d;
+    --navy-850: #0d1729;
+    --navy-800: #111f36;
+    --gold-400: #e5c158;
+    --gold-500: #d4af37;
+    --gold-600: #b89223;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #08101d;
+    color: #f8fafc;
+    font-family: 'Manrope', 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  html[lang="bn"] {
+    font-family: 'Hind Siliguri', 'Manrope', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #08101d;
+    color: #f1f5f9;
+    letter-spacing: 0.005em;
+  }
+
+  html[lang="bn"] body {
+    letter-spacing: 0;
+    line-height: 1.72;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Outfit', 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  html[lang="bn"] h1,
+  html[lang="bn"] h2,
+  html[lang="bn"] h3,
+  html[lang="bn"] h4 {
+    font-family: 'Hind Siliguri', 'Outfit', system-ui, -apple-system, sans-serif;
+    letter-spacing: 0;
+  }
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-display {
+  font-family: 'Outfit', 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="[PROJECT IMAGE 01] IlmBridge Website placeholder">
+  <defs>
+    <linearGradient id="p1Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#112039" />
+      <stop offset="100%" stop-color="#091221" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#p1Grad)" />
+  <rect x="24" y="24" width="752" height="452" fill="none" stroke="#D4AF37" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="8 8" />
+  <!-- Browser wireframe -->
+  <rect x="110" y="74" width="580" height="310" rx="12" fill="#0B1628" stroke="#334155" stroke-width="1.5" />
+  <line x1="110" y1="110" x2="690" y2="110" stroke="#334155" stroke-width="1.5" />
+  <circle cx="136" cy="92" r="5" fill="#475569" />
+  <circle cx="154" cy="92" r="5" fill="#475569" />
+  <circle cx="172" cy="92" r="5" fill="#475569" />
+  <rect x="210" y="84" width="260" height="16" rx="4" fill="#162540" />
+  <text x="400" y="185" text-anchor="middle" fill="#F8FAFC" font-family="Georgia, serif" font-size="30" font-weight="600">IlmBridge</text>
+  <text x="400" y="218" text-anchor="middle" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Qur'an, Arabic &amp; Children's Learning Platform</text>
+  <rect x="275" y="250" width="250" height="36" rx="6" fill="#D4AF37" fill-opacity="0.16" stroke="#D4AF37" stroke-opacity="0.5" stroke-width="1" />
+  <text x="400" y="273" text-anchor="middle" fill="#E5C158" font-family="system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="1.5">[PROJECT IMAGE 01]</text>
+  <text x="400" y="426" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14" font-weight="500">IlmBridge Website Screenshot Placeholder (16:10)</text>
+  <text x="400" y="450" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="12">Replace: public/images/project-01-ilmbridge.svg</text>
+</svg>

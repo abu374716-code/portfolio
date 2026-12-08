@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750" role="img" aria-label="[YOUR PROFILE PHOTO] placeholder">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F1C33" />
+      <stop offset="100%" stop-color="#08101D" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#08101D" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#bgGrad)" />
+  <rect width="600" height="750" fill="url(#glow)" />
+  <rect x="24" y="24" width="552" height="702" fill="none" stroke="#D4AF37" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="8 8" />
+  <!-- Minimalist portrait silhouette -->
+  <circle cx="300" cy="265" r="76" fill="#162540" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="1.5" />
+  <path d="M168 510 C168 415 224 375 300 375 C376 375 432 415 432 510" fill="#162540" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="1.5" />
+  <line x1="210" y1="560" x2="390" y2="560" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="1" />
+  <text x="300" y="602" text-anchor="middle" fill="#D4AF37" font-family="system-ui, sans-serif" font-size="20" font-weight="600" letter-spacing="2">[YOUR PROFILE PHOTO]</text>
+  <text x="300" y="634" text-anchor="middle" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Abu Said — Recommended Ratio 4:5 (JPG / PNG / WebP)</text>
+  <text x="300" y="660" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="12">Replace in public/images/ &amp; src/config/portfolioConfig.ts</text>
+</svg>

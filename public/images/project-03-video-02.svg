@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="[PROJECT IMAGE 03] AI Video Sample 02 placeholder">
+  <defs>
+    <linearGradient id="p3Grad" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#142642" />
+      <stop offset="100%" stop-color="#08101D" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#p3Grad)" />
+  <rect x="24" y="24" width="752" height="402" fill="none" stroke="#D4AF37" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="8 8" />
+  <circle cx="400" cy="185" r="46" fill="#D4AF37" fill-opacity="0.14" stroke="#D4AF37" stroke-opacity="0.7" stroke-width="2" />
+  <polygon points="388,165 388,205 424,185" fill="#D4AF37" />
+  <text x="400" y="275" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="22" font-weight="600">IlmBridge AI Video Sample 02</text>
+  <text x="400" y="308" text-anchor="middle" fill="#E5C158" font-family="system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="1.5">[PROJECT IMAGE 03]</text>
+  <text x="400" y="352" text-anchor="middle" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">AI Promotional / Educational Video Thumbnail Placeholder (16:9)</text>
+  <text x="400" y="376" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="12">Replace: public/images/project-03-video-02.svg</text>
+</svg>

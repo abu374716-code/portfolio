@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="[YOUR LOGO] placeholder">
+  <rect width="240" height="240" rx="28" fill="#0D1729" />
+  <rect x="10" y="10" width="220" height="220" rx="22" fill="none" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="6 6" />
+  <text x="120" y="106" text-anchor="middle" fill="#D4AF37" font-family="Georgia, serif" font-size="52" font-weight="600" letter-spacing="2">AS</text>
+  <line x1="68" y1="126" x2="172" y2="126" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="1.5" />
+  <text x="120" y="154" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="1.5">[YOUR LOGO]</text>
+  <text x="120" y="176" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">Replace: public/images/personal-logo.svg</text>
+</svg>
