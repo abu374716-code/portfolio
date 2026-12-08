@@ -33,8 +33,8 @@ export const portfolioConfig = {
    */
   projects: {
     ilmBridgeWebsiteUrl: 'https://ilmbridge.netlify.app',
-    videoSample01Url: '', // Example: 'https://drive.google.com/file/d/YOUR_FILE_ID/view'
-    videoSample02Url: '', // Example: 'https://drive.google.com/file/d/YOUR_FILE_ID/view'
+    videoSample01Url: 'https://drive.google.com/file/d/1Utzf3WktWb_JM8_vuj5MPX7K4w8Wv_D3/view?usp=sharing', // Example: 'https://drive.google.com/file/d/YOUR_FILE_ID/view'
+    videoSample02Url: 'https://drive.google.com/file/d/1ARf05T1iuVwnMwIuACt7SlwXoAqrI_eL/view?usp=sharing', // Example: 'https://drive.google.com/file/d/YOUR_FILE_ID/view'
   },
 
   /**
@@ -42,8 +42,8 @@ export const portfolioConfig = {
    * Leave empty until you are ready to publish your real contact information.
    */
   contact: {
-    email: '', // Example: 'hello@yourdomain.com'
-    whatsappNumber: '', // Example: '+8801XXXXXXXXX'
+    email: 'abu374716@gmail.com', // Example: 'hello@yourdomain.com'
+    whatsappNumber: '+8801837823241', // Example: '+8801XXXXXXXXX'
     formspreeEndpoint: '', // Optional: 'https://formspree.io/f/YOUR_FORM_ID' (Netlify Forms is already active by default)
     socialLinks: {
       facebook: '', // Example: 'https://facebook.com/yourprofile'
