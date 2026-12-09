@@ -185,7 +185,7 @@ export const translations: Record<Language, TranslationContent> = {
   en: {
     meta: {
       siteTitle: 'Abu Said',
-      role: 'AI Video Creator & Web Designer',
+      role: 'AI Video Creator, Web Designer, Facebook Marketer & ChatGPT Marketer',
       location: 'Dhaka, Bangladesh',
     },
     nav: {
@@ -202,7 +202,7 @@ export const translations: Record<Language, TranslationContent> = {
     home: {
       kicker: 'Dhaka, Bangladesh · Available for Projects & Roles',
       name: 'Abu Said',
-      role: 'AI Video Creator & Web Designer',
+      role: 'AI Video Creator, Web Designer, Facebook Marketer & ChatGPT Marketer',
       headline: 'Turning Ideas into Creative Digital Experiences.',
       subheadline:
         'I create engaging AI-powered promotional and educational videos alongside clean, modern websites designed for clarity, purpose, and real audience connection.',
@@ -412,6 +412,28 @@ export const translations: Record<Language, TranslationContent> = {
             'Coordinated web and campaign assets',
           ],
         },
+        {
+          number: '07',
+          title: 'Facebook Marketing',
+          summary:
+            'Targeted Facebook marketing to help your business reach the right audience, grow its page, and turn followers into customers.',
+          deliverables: [
+            'Facebook page growth & promotion',
+            'Targeted ad campaigns & boosting',
+            'Engaging posts, reels & offers',
+        ],
+        },
+        {
+          number: '08',
+          title: 'ChatGPT Marketing',
+          summary:
+            'Smart, AI-assisted marketing content powered by ChatGPT — clear messaging, campaign ideas, and customer communication that converts.',
+          deliverables: [
+            'AI-written marketing copy & captions',
+            'Campaign ideas & content planning',
+            'Customer messaging & follow-up drafts',
+        ],
+        },
       ],
       collaborationHeading: 'Need a Custom Creative Package?',
       collaborationText:
@@ -571,7 +593,7 @@ export const translations: Record<Language, TranslationContent> = {
   bn: {
     meta: {
       siteTitle: 'আবু সাঈদ',
-      role: 'এআই ভিডিও ক্রিয়েটর ও ওয়েব ডিজাইনার',
+      role: 'এআই ভিডিও ক্রিয়েটর, ওয়েব ডিজাইনার, ফেসবুক মার্কেটার ও চ্যাটজিপিটি মার্কেটার',
       location: 'ঢাকা, বাংলাদেশ',
     },
     nav: {
@@ -588,7 +610,7 @@ export const translations: Record<Language, TranslationContent> = {
     home: {
       kicker: 'ঢাকা, বাংলাদেশ · নতুন প্রজেক্ট ও কাজের জন্য উন্মুক্ত',
       name: 'আবু সাঈদ',
-      role: 'এআই ভিডিও ক্রিয়েটর ও ওয়েব ডিজাইনার',
+      role: 'এআই ভিডিও ক্রিয়েটর, ওয়েব ডিজাইনার, ফেসবুক মার্কেটার ও চ্যাটজিপিটি মার্কেটার',
       headline: 'ধারণাকে রূপ দিই সৃজনশীল ডিজিটাল অভিজ্ঞতায়।',
       subheadline:
         'আমি এআই-ভিত্তিক প্রমোশনাল ও শিক্ষামূলক ভিডিও তৈরির পাশাপাশি আধুনিক, পরিচ্ছন্ন এবং সহজবোধ্য ওয়েবসাইট ডিজাইন করি।',
@@ -637,7 +659,7 @@ export const translations: Record<Language, TranslationContent> = {
         'উদ্দেশ্যমূলক যোগাযোগ, ইসলামি শিক্ষার ভিত্তি এবং আধুনিক এআই সৃজনশীলতার সমন্বয়।',
       leadHeading: 'শিক্ষা ও প্রযুক্তির সমন্বয়ে সহজ ও অর্থবহ ডিজিটাল উপস্থাপনা।',
       paragraphs: [
-        'আমি আবু সাঈদ—ঢাকা, বাংলাদেশে অবস্থানরত একজন এআই ভিডিও ক্রিয়েটর ও ওয়েব ডিজাইনার। জটিল বা গুরুত্বপূর্ণ বিষয়গুলোকে সহজ ভিডিও এবং গোছানো ওয়েবসাইটের মাধ্যমে মানুষের সামনে তুলে ধরাই আমার কাজের মূল লক্ষ্য।',
+        'আমি আবু সাঈদ—ঢাকা, বাংলাদেশে অবস্থানরত একজন এআই ভিডিও ক্রিয়েটর, ওয়েব ডিজাইনার, ফেসবুক মার্কেটার ও চ্যাটজিপিটি মার্কেটার। জটিল বা গুরুত্বপূর্ণ বিষয়গুলোকে সহজ ভিডিও এবং গোছানো ওয়েবসাইটের মাধ্যমে মানুষের সামনে তুলে ধরাই আমার কাজের মূল লক্ষ্য।',
         'এআই-ভিত্তিক সৃজনশীল কাজের প্রতি আমার গভীর আগ্রহ রয়েছে। স্ক্রিপ্ট লেখা, এআই ভয়েস জেনারেশন, ভিজ্যুয়াল সাজানো এবং ভিডিও এডিটিংয়ের মাধ্যমে আমি এমন প্রমোশনাল ও শিক্ষামূলক ভিডিও তৈরি করি যা দর্শকের মনোযোগ ধরে রাখে।',
         'ভিডিও তৈরির পাশাপাশি আধুনিক এআই টুলস, HTML ও CSS ব্যবহার করে আমি পরিচ্ছন্ন ওয়েবসাইট ডিজাইন করি। ডিজিটাল মার্কেটিং ও সৃজনশীল যোগাযোগের প্রতিও আমার আগ্রহ রয়েছে, যাতে প্রতিটি কনটেন্ট তার সঠিক লক্ষ্য পূরণ করতে পারে।',
         'ইসলামি শিক্ষা ও শিক্ষকতার পটভূমি আমাকে শৃঙ্খলা, স্পষ্টতা এবং দায়িত্বশীলভাবে তথ্য উপস্থাপনের অভ্যাস গড়ে দিয়েছে। শিক্ষামূলক উদ্যোগ কিংবা ব্যবসায়িক প্রচারণা—প্রতিটি কাজেই আমি সততা ও সহজবোধ্যতাকে গুরুত্ব দিই।',
@@ -797,6 +819,28 @@ export const translations: Record<Language, TranslationContent> = {
             'শিক্ষামূলক ও কর্পোরেট প্রেজেন্টেশন',
             'ওয়েব ও মার্কেটিং অ্যাসেট সমন্বয়',
           ],
+        },
+        {
+          number: '০৭',
+          title: 'ফেসবুক মার্কেটিং',
+          summary:
+            'সঠিক দর্শকের কাছে পৌঁছাতে টার্গেটেড ফেসবুক মার্কেটিং — পেজ বৃদ্ধি, প্রচারণা এবং ফলোয়ারকে কাস্টমারে রূপান্তর।',
+          deliverables: [
+            'ফেসবুক পেজ বৃদ্ধি ও প্রচারণা',
+            'টার্গেটেড বিজ্ঞাপন ও বুস্টিং',
+            'আকর্ষণীয় পোস্ট, রিলস ও অফার',
+        ],
+        },
+        {
+          number: '০৮',
+          title: 'চ্যাটজিপিটি মার্কেটিং',
+          summary:
+            'ChatGPT দিয়ে স্মার্ট মার্কেটিং কনটেন্ট — স্পষ্ট বার্তা, ক্যাম্পেইন আইডিয়া এবং কাস্টমারের সাথে কার্যকর যোগাযোগ।',
+          deliverables: [
+            'এআই দিয়ে মার্কেটিং কপি ও ক্যাপশন',
+            'ক্যাম্পেইন আইডিয়া ও কনটেন্ট পরিকল্পনা',
+            'কাস্টমার মেসেজ ও ফলো-আপ ড্রাফট',
+        ],
         },
       ],
       collaborationHeading: 'আপনার প্রজেক্টের জন্য বিশেষ পরিকল্পনা প্রয়োজন?',
