@@ -18,8 +18,7 @@ export const portfolioConfig = {
    * and update the filename below if the extension changes.
    */
   media: {
-    personalLogo:
-      'https://res.cloudinary.com/qxtowaym/image/upload/v1791381289/ChatGPT_Image_Sep_30_2026_07_09_08_AM.png',
+    personalLogo: '/images/profile-photo.jpg',
     profilePhoto: '/images/profile-photo.jpg',
     project01Image: '/images/project-01-ilmbridge.svg',
     project02Image: '/images/project-02-video-01.svg',
