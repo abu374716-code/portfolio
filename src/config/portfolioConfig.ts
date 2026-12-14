@@ -18,7 +18,7 @@ export const portfolioConfig = {
    * and update the filename below if the extension changes.
    */
   media: {
-    personalLogo: '/images/profile-photo.jpg',
+    personalLogo: '/images/logo.webp',
     profilePhoto: '/images/profile-photo.jpg',
     project01Image: '/images/project-01-ilmbridge.svg',
     project02Image: '/images/project-02-video-01.svg',
