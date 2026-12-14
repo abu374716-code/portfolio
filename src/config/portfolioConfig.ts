@@ -20,8 +20,7 @@ export const portfolioConfig = {
   media: {
     personalLogo:
       'https://res.cloudinary.com/qxtowaym/image/upload/v1791381289/ChatGPT_Image_Sep_30_2026_07_09_08_AM.png',
-    profilePhoto:
-      'https://res.cloudinary.com/qxtowaym/image/upload/v1791381289/ChatGPT_Image_Sep_30_2026_07_09_08_AM.png',
+    profilePhoto: '/images/profile-photo.jpg',
     project01Image: '/images/project-01-ilmbridge.svg',
     project02Image: '/images/project-02-video-01.svg',
     project03Image: '/images/project-03-video-02.svg',
